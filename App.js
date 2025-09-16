@@ -2,24 +2,34 @@ import { useState } from 'react';
 import { View, Text, Button, TextInput, ScrollView, StyleSheet, Image } from 'react-native';
 
 export default function App() {
-  const [contar, setContar] = useState(1);
+  const [contar, setContar] = useState(100);
   const [nome, setNome] = useState("");
-  const [valor1, setValor1] = useState(0);
-  const [valor2, setValor2] = useState(0);
-  const [resultadoSoma, setResultadoSoma] = useState(0);
+  const [valor1, setValor1] = useState();
+  const [valor2, setValor2] = useState();
+  const [resultadoSoma, setResultadoSoma] = useState();
+  
 
   /* Criando funções*/
 
   /* Função para somar */
   const funcSomar = () => {
-    setResultadoSoma(parseInt(valor1) + parseInt(valor2));
+    setResultadoSoma:(parseInt(valor1) + parseInt(valor2));
   }
 
   /* Função para subtrair */
+  const funcSubtrair = () => {
+     setresultadosubtrair(parseInt(valor1)+ parseInt(valor2));
+  }
 
   /* Função para multiplicar */
+  const funcmultolicar = () => {
+    setresultadomultiplicar(parseInt(valor1)+ parseInt(valor2));
+  }
 
   /* Função para dividir */
+  const funcdividir = () => {
+    setresultadodividir(parseInt(valor1)+ parseInt(valor2));
+  }
 
 
 
